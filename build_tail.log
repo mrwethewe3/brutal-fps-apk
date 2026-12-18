@@ -1,0 +1,49 @@
+ls: cannot access '/github/home/.config/godot/': No such file or directory
+-rw-r--r-- 1 root root 2651 Aug  7  2022 /root/debug.keystore
+
+/github/home/.local/share/godot/templates/:
+total 12
+drwxr-xr-x 3 root root 4096 Dec 18 09:34 .
+drwxr-xr-x 3 root root 4096 Dec 18 09:34 ..
+drwxr-xr-x 2 root root 4096 Aug  7  2022 3.5.stable
+cat: /github/home/.config/godot/editor_settings-3.tres: No such file or directory
+ERROR: Cannot export project with preset "Android" due to configuration errors:
+Debug keystore not configured in the Editor Settings nor in the preset.
+A valid Android SDK path is required in Editor Settings.
+
+   at: _fs_changed (editor/editor_node.cpp:802)
+ERROR: Project export for preset "Android" failed.
+   at: _fs_changed (editor/editor_node.cpp:818)
+Godot Engine v3.5.stable.official.991bb6ac7 - https://godotengine.org
+ 
+CORE API HASH: 15064600932698678848
+EDITOR API HASH: 14095490030981613677
+Construct gdnative interface
+
+Destruct gdnative interface
+
+Class 'BulletPhysicsDirectSpaceState' is not exposed, skipping.
+Class 'BulletPhysicsServer' is not exposed, skipping.
+Class 'EditorPropertyNameProcessor' is not exposed, skipping.
+Class 'GDScriptNativeClass' is not exposed, skipping.
+Class 'IP_Unix' is not exposed, skipping.
+Class 'InputDefault' is not exposed, skipping.
+Class 'Physics2DDirectSpaceStateSW' is not exposed, skipping.
+Class 'Physics2DServerSW' is not exposed, skipping.
+Class 'ResourceImporterMP3' is not exposed, skipping.
+Class 'ResourceImporterOGGVorbis' is not exposed, skipping.
+Loading resource: res://scripts/Game.gd
+Loading resource: res://scripts/Net.gd
+Loading resource: res://scripts/MapLoader.gd
+Loading resource: res://scripts/MirageMap.gd
+Loading resource: res://scripts/MirageNav.gd
+Loading resource: res://scripts/GoldBsp.gd
+Loading resource: res://scripts/NavGen.gd
+Loading resource: res://scripts/Console.gd
+Loaded builtin certs
+EditorSettings: Save OK!
+EditorSettings: Save OK!
+EXIT=1
+total 8
+drwxr-xr-x 2 root root 4096 Dec 18 09:34 .
+drwxrwxrwt 1 root root 4096 Dec 18 09:34 ..
