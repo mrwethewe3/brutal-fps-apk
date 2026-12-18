@@ -179,7 +179,7 @@ Exporting for Android...
 - apk expansion enabled: false
 - enabled abis: armeabi-v7a,arm64-v8a
 - export filter: 0
-- include filter: 
+- include filter: models/*,maps/*
 - exclude filter: 
 Using default splash image.
 Creating splash background color image.
@@ -293,8 +293,8 @@ Successfully completed signing build.
 export: end
 EditorSettings: Save OK!
 EXIT=0
-total 28968
-drwxr-xr-x 2 root root     4096 Dec 18 09:37 .
-drwxrwxrwt 1 root root     4096 Dec 18 09:37 ..
--rw-r--r-- 1 root root 29405750 Dec 18 09:37 game.apk
--rw-r--r-- 1 root root   239020 Dec 18 09:37 game.apk.idsig
+total 30656
+drwxr-xr-x 2 root root     4096 Dec 18 10:41 .
+drwxrwxrwt 1 root root     4096 Dec 18 10:41 ..
+-rw-r--r-- 1 root root 31122591 Dec 18 10:41 game.apk
+-rw-r--r-- 1 root root   251308 Dec 18 10:41 game.apk.idsig
