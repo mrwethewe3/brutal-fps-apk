@@ -44,7 +44,11 @@ jobs:
           B=$(base64 -w0 /tmp/short.log)
           URL=https://api.github.com/repos/${{ github.repository }}/contents/build.log
           SHA=$(curl -s -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" $URL | grep -m1 '"sha"' | cut -d'"' -f4)
-          printf '{"message":"log","content":"%s","sha":"%s"}' "$B" "$SHA" > /tmp/b.json
+          if [ -n "$SHA" ]; then
+            printf '{"message":"log","content":"%s","sha":"%s"}' "$B" "$SHA" > /tmp/b.json
+          else
+            printf '{"message":"log","content":"%s"}' "$B" > /tmp/b.json
+          fi
           curl -s -X PUT -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" $URL -d @/tmp/b.json | head -c 200
 
       - uses: actions/upload-artifact@v4
