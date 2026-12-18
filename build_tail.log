@@ -1,19 +1,144 @@
-ls: cannot access '/github/home/.config/godot/': No such file or directory
--rw-r--r-- 1 root root 2651 Aug  7  2022 /root/debug.keystore
+unicode = 78
 
-/github/home/.local/share/godot/templates/:
-total 12
-drwxr-xr-x 3 root root 4096 Dec 18 09:34 .
-drwxr-xr-x 3 root root 4096 Dec 18 09:34 ..
-drwxr-xr-x 2 root root 4096 Aug  7  2022 3.5.stable
-cat: /github/home/.config/godot/editor_settings-3.tres: No such file or directory
-ERROR: Cannot export project with preset "Android" due to configuration errors:
-Debug keystore not configured in the Editor Settings nor in the preset.
-A valid Android SDK path is required in Editor Settings.
+[sub_resource type="InputEventKey" id=2]
+scancode = 16777224
+unicode = 16777224
 
-   at: _fs_changed (editor/editor_node.cpp:802)
-ERROR: Project export for preset "Android" failed.
-   at: _fs_changed (editor/editor_node.cpp:818)
+[sub_resource type="InputEventKey" id=3]
+control = true
+command = true
+scancode = 68
+unicode = 68
+
+[sub_resource type="InputEventKey" id=4]
+alt = true
+scancode = 16777231
+unicode = 16777231
+
+[sub_resource type="InputEventKey" id=5]
+alt = true
+scancode = 16777233
+unicode = 16777233
+
+[sub_resource type="InputEventKey" id=6]
+alt = true
+scancode = 16777232
+unicode = 16777232
+
+[sub_resource type="InputEventKey" id=7]
+control = true
+command = true
+scancode = 16777234
+unicode = 16777234
+
+[sub_resource type="InputEventKey" id=8]
+control = true
+command = true
+scancode = 16777232
+unicode = 16777232
+
+[sub_resource type="InputEventKey" id=9]
+scancode = 16777248
+unicode = 16777248
+
+[sub_resource type="InputEventKey" id=10]
+alt = true
+scancode = 70
+unicode = 70
+
+[sub_resource type="InputEventKey" id=11]
+control = true
+command = true
+scancode = 72
+unicode = 72
+
+[sub_resource type="InputEventKey" id=12]
+alt = true
+scancode = 86
+unicode = 86
+
+[sub_resource type="InputEventKey" id=13]
+control = true
+command = true
+scancode = 69
+unicode = 69
+
+[sub_resource type="InputEventKey" id=14]
+control = true
+command = true
+scancode = 73
+unicode = 73
+
+[sub_resource type="InputEventKey" id=15]
+control = true
+command = true
+scancode = 78
+unicode = 78
+
+[sub_resource type="InputEventKey" id=16]
+scancode = 16777224
+unicode = 16777224
+
+[sub_resource type="InputEventKey" id=17]
+scancode = 16777245
+unicode = 16777245
+
+[sub_resource type="InputEventKey" id=18]
+control = true
+command = true
+scancode = 82
+unicode = 82
+
+[sub_resource type="InputEventKey" id=19]
+control = true
+command = true
+scancode = 83
+unicode = 83
+
+[resource]
+text_editor/highlighting/symbol_color = Color( 0.67, 0.785, 1, 1 )
+text_editor/highlighting/keyword_color = Color( 1, 0.44, 0.52, 1 )
+text_editor/highlighting/control_flow_keyword_color = Color( 1, 0.55, 0.8, 1 )
+text_editor/highlighting/base_type_color = Color( 0.26, 1, 0.76, 1 )
+text_editor/highlighting/engine_type_color = Color( 0.556, 1, 0.856, 1 )
+text_editor/highlighting/user_type_color = Color( 0.778, 1, 0.928, 1 )
+text_editor/highlighting/comment_color = Color( 0.8, 0.8075, 0.8275, 0.5 )
+text_editor/highlighting/string_color = Color( 1, 0.925, 0.63, 1 )
+text_editor/highlighting/background_color = Color( 0.125, 0.14375, 0.19375, 1 )
+text_editor/highlighting/completion_background_color = Color( 0.2, 0.23, 0.31, 1 )
+text_editor/highlighting/completion_selected_color = Color( 1, 1, 1, 0.07 )
+text_editor/highlighting/completion_existing_color = Color( 1, 1, 1, 0.14 )
+text_editor/highlighting/completion_font_color = Color( 0.8, 0.8075, 0.8275, 1 )
+text_editor/highlighting/text_color = Color( 0.8, 0.8075, 0.8275, 1 )
+text_editor/highlighting/line_number_color = Color( 0.8, 0.8075, 0.8275, 0.5 )
+text_editor/highlighting/safe_line_number_color = Color( 0.8, 0.969, 0.8275, 0.75 )
+text_editor/highlighting/caret_color = Color( 1, 1, 1, 1 )
+text_editor/highlighting/text_selected_color = Color( 0.1, 0.115, 0.155, 1 )
+text_editor/highlighting/brace_mismatch_color = Color( 1, 0.47, 0.42, 1 )
+text_editor/highlighting/current_line_color = Color( 1, 1, 1, 0.07 )
+text_editor/highlighting/line_length_guideline_color = Color( 0.2, 0.23, 0.31, 1 )
+text_editor/highlighting/word_highlighted_color = Color( 1, 1, 1, 0.07 )
+text_editor/highlighting/number_color = Color( 0.63, 1, 0.88, 1 )
+text_editor/highlighting/function_color = Color( 0.34, 0.7, 1, 1 )
+text_editor/highlighting/member_variable_color = Color( 0.736, 0.88, 1, 1 )
+text_editor/highlighting/mark_color = Color( 1, 0.47, 0.42, 0.3 )
+text_editor/highlighting/breakpoint_color = Color( 1, 0.47, 0.42, 1 )
+text_editor/highlighting/code_folding_color = Color( 1, 1, 1, 0.7 )
+text_editor/highlighting/search_result_color = Color( 1, 1, 1, 0.07 )
+asset_library/available_urls = {
+"godotengine.org (Official)": "https://godotengine.org/asset-library/api"
+}
+asset_library/use_threads = true
+shortcuts = [ "file_dialog/create_folder", SubResource( 1 ), "file_dialog/delete", SubResource( 2 ), "file_dialog/focus_path", SubResource( 3 ), "file_dialog/go_back", SubResource( 4 ), "file_dialog/go_forward", SubResource( 5 ), "file_dialog/go_up", SubResource( 6 ), "file_dialog/move_favorite_down", SubResource( 7 ), "file_dialog/move_favorite_up", SubResource( 8 ), "file_dialog/refresh", SubResource( 9 ), "file_dialog/toggle_favorite", SubResource( 10 ), "file_dialog/toggle_hidden_files", SubResource( 11 ), "file_dialog/toggle_mode", SubResource( 12 ), "project_manager/edit_project", SubResource( 13 ), "project_manager/import_project", SubResource( 14 ), "project_manager/new_project", SubResource( 15 ), "project_manager/remove_project", SubResource( 16 ), "project_manager/rename_project", SubResource( 17 ), "project_manager/run_project", SubResource( 18 ), "project_manager/scan_projects", SubResource( 19 ) ]
+export/android/android_sdk_path = "/usr/lib/android-sdk"
+export/android/debug_keystore = "/root/debug.keystore"
+export/android/debug_keystore_user = "androiddebugkey"
+export/android/debug_keystore_pass = "android"
+export/android/force_system_user = false
+export/android/timestamping_authority_url = ""
+export/android/shutdown_adb_on_exit = true
+ERROR: Error opening file ''.
+   at: load_image (core/io/image_loader.cpp:55)
 Godot Engine v3.5.stable.official.991bb6ac7 - https://godotengine.org
  
 CORE API HASH: 15064600932698678848
@@ -32,6 +157,8 @@ Class 'Physics2DDirectSpaceStateSW' is not exposed, skipping.
 Class 'Physics2DServerSW' is not exposed, skipping.
 Class 'ResourceImporterMP3' is not exposed, skipping.
 Class 'ResourceImporterOGGVorbis' is not exposed, skipping.
+Loading resource: /github/home/.config/godot/editor_settings-3.tres
+EditorSettings: Load OK!
 Loading resource: res://scripts/Game.gd
 Loading resource: res://scripts/Net.gd
 Loading resource: res://scripts/MapLoader.gd
@@ -42,8 +169,132 @@ Loading resource: res://scripts/NavGen.gd
 Loading resource: res://scripts/Console.gd
 Loaded builtin certs
 EditorSettings: Save OK!
+export: begin: Exporting for Android steps: 105
+Exporting for Android...
+- debug build: true
+- export path: /tmp/out/game.apk
+- export format: 0
+- sign build: true
+- custom build enabled: false
+- apk expansion enabled: false
+- enabled abis: armeabi-v7a,arm64-v8a
+- export filter: 0
+- include filter: 
+- exclude filter: 
+Using default splash image.
+Creating splash background color image.
+Loading regular icon from 
+- falling back to project icon: 
+Loading adaptive foreground icon from 
+- falling back to using the regular icon
+0 param: --xr_mode_regular
+1 param: --use_immersive
+Starting legacy build system..
+	export: step 0: Creating APK...
+ADDING: classes.dex
+ADDING: lib/arm64-v8a/libc++_shared.so
+ADDING: lib/arm64-v8a/libgodot_android.so
+ADDING: lib/armeabi-v7a/libc++_shared.so
+ADDING: lib/armeabi-v7a/libgodot_android.so
+ADDING: kotlin/annotation/annotation.kotlin_builtins
+ADDING: kotlin/collections/collections.kotlin_builtins
+ADDING: kotlin/coroutines/coroutines.kotlin_builtins
+ADDING: kotlin/internal/internal.kotlin_builtins
+ADDING: kotlin/kotlin.kotlin_builtins
+ADDING: kotlin/ranges/ranges.kotlin_builtins
+ADDING: kotlin/reflect/reflect.kotlin_builtins
+Adding permission android.permission.INTERNET
+ADDING: AndroidManifest.xml
+ADDING: res/anim-v21/fragment_fast_out_extra_slow_in.xml
+ADDING: res/anim/fragment_fast_out_extra_slow_in.xml
+ADDING: res/animator/fragment_close_enter.xml
+ADDING: res/animator/fragment_close_exit.xml
+ADDING: res/animator/fragment_fade_enter.xml
+ADDING: res/animator/fragment_fade_exit.xml
+ADDING: res/animator/fragment_open_enter.xml
+ADDING: res/animator/fragment_open_exit.xml
+ADDING: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+ADDING: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+ADDING: res/drawable-hdpi-v4/notification_bg_normal.9.png
+ADDING: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+ADDING: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+ADDING: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+ADDING: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+ADDING: res/drawable-mdpi-v4/notification_bg_normal.9.png
+ADDING: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+ADDING: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+ADDING: res/drawable-nodpi-v4/splash.png
+ADDING: res/drawable-nodpi-v4/splash_bg_color.png
+ADDING: res/drawable-v21/notification_action_background.xml
+ADDING: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+ADDING: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+ADDING: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+ADDING: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+ADDING: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+ADDING: res/drawable/notification_bg.xml
+ADDING: res/drawable/notification_bg_low.xml
+ADDING: res/drawable/notification_icon_background.xml
+ADDING: res/drawable/notification_tile_bg.xml
+ADDING: res/drawable/splash_drawable.xml
+ADDING: res/layout-v16/notification_template_custom_big.xml
+ADDING: res/layout-v21/notification_action.xml
+ADDING: res/layout-v21/notification_action_tombstone.xml
+ADDING: res/layout-v21/notification_template_custom_big.xml
+ADDING: res/layout-v21/notification_template_icon_group.xml
+ADDING: res/layout/custom_dialog.xml
+ADDING: res/layout/downloading_expansion.xml
+ADDING: res/layout/godot_app_layout.xml
+ADDING: res/layout/notification_action.xml
+ADDING: res/layout/notification_action_tombstone.xml
+ADDING: res/layout/notification_template_icon_group.xml
+ADDING: res/layout/notification_template_part_chronometer.xml
+ADDING: res/layout/notification_template_part_time.xml
+ADDING: res/layout/status_bar_ongoing_event_progress_bar.xml
+ADDING: res/mipmap-anydpi-v26/icon.xml
+ADDING: res/mipmap-hdpi-v4/icon.png
+ADDING: res/mipmap-hdpi-v4/icon_background.png
+ADDING: res/mipmap-hdpi-v4/icon_foreground.png
+ADDING: res/mipmap-mdpi-v4/icon.png
+ADDING: res/mipmap-mdpi-v4/icon_background.png
+ADDING: res/mipmap-mdpi-v4/icon_foreground.png
+ADDING: res/mipmap-xhdpi-v4/icon.png
+ADDING: res/mipmap-xhdpi-v4/icon_background.png
+ADDING: res/mipmap-xhdpi-v4/icon_foreground.png
+ADDING: res/mipmap-xxhdpi-v4/icon.png
+ADDING: res/mipmap-xxhdpi-v4/icon_background.png
+ADDING: res/mipmap-xxhdpi-v4/icon_foreground.png
+ADDING: res/mipmap-xxxhdpi-v4/icon.png
+ADDING: res/mipmap-xxxhdpi-v4/icon_background.png
+ADDING: res/mipmap-xxxhdpi-v4/icon_foreground.png
+ADDING: res/mipmap/icon.png
+ADDING: res/mipmap/icon_background.png
+ADDING: res/mipmap/icon_foreground.png
+ADDING: resources.arsc
+	export: step 1: Adding files...
+	export: step 103: Aligning APK...
+Starting signing of the APK binary using /usr/lib/android-sdk/build-tools/30.0.3/apksigner
+	export: step 104: Signing debug APK...
+Signing debug binary using: 
+/usr/lib/android-sdk/build-tools/30.0.3/apksigner sign --verbose --ks /root/debug.keystore --ks-pass pass:android --ks-key-alias androiddebugkey /tmp/out/game.apk
+Signed
+
+	export: step 105: Verifying APK...
+Verifying signed build using: 
+/usr/lib/android-sdk/build-tools/30.0.3/apksigner verify --verbose /tmp/out/game.apk
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+
+Successfully completed signing build.
+export: end
 EditorSettings: Save OK!
-EXIT=1
-total 8
-drwxr-xr-x 2 root root 4096 Dec 18 09:34 .
-drwxrwxrwt 1 root root 4096 Dec 18 09:34 ..
+EXIT=0
+total 28968
+drwxr-xr-x 2 root root     4096 Dec 18 09:37 .
+drwxrwxrwt 1 root root     4096 Dec 18 09:37 ..
+-rw-r--r-- 1 root root 29405750 Dec 18 09:37 game.apk
+-rw-r--r-- 1 root root   239020 Dec 18 09:37 game.apk.idsig
