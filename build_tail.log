@@ -294,7 +294,7 @@ export: end
 EditorSettings: Save OK!
 EXIT=0
 total 30656
-drwxr-xr-x 2 root root     4096 Dec 18 10:41 .
-drwxrwxrwt 1 root root     4096 Dec 18 10:41 ..
--rw-r--r-- 1 root root 31122591 Dec 18 10:41 game.apk
--rw-r--r-- 1 root root   251308 Dec 18 10:41 game.apk.idsig
+drwxr-xr-x 2 root root     4096 Dec 18 11:04 .
+drwxrwxrwt 1 root root     4096 Dec 18 11:04 ..
+-rw-r--r-- 1 root root 31122591 Dec 18 11:04 game.apk
+-rw-r--r-- 1 root root   251308 Dec 18 11:04 game.apk.idsig
