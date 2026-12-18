@@ -37,19 +37,11 @@ jobs:
           } > /tmp/build.log 2>&1
           test -f /tmp/out/game.apk
 
-      - name: Push log
+      - uses: actions/upload-artifact@v4
         if: always()
-        run: |
-          tail -n 250 /tmp/build.log > /tmp/short.log || echo "no log" > /tmp/short.log
-          B=$(base64 -w0 /tmp/short.log)
-          URL=https://api.github.com/repos/${{ github.repository }}/contents/build.log
-          SHA=$(curl -s -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" $URL | grep -m1 '"sha"' | cut -d'"' -f4)
-          if [ -n "$SHA" ]; then
-            printf '{"message":"log","content":"%s","sha":"%s"}' "$B" "$SHA" > /tmp/b.json
-          else
-            printf '{"message":"log","content":"%s"}' "$B" > /tmp/b.json
-          fi
-          curl -s -X PUT -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" $URL -d @/tmp/b.json | head -c 200
+        with:
+          name: build-log
+          path: /tmp/build.log
 
       - uses: actions/upload-artifact@v4
         with:
@@ -62,3 +54,22 @@ jobs:
           tag_name: apk-${{ github.run_number }}
           name: APK ${{ github.run_number }}
           files: /tmp/out/game.apk
+
+  log:
+    needs: android
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: build-log
+      - name: Commit log
+        run: |
+          tail -n 300 build.log > build_tail.log
+          rm build.log
+          git config user.name bot
+          git config user.email bot@example.com
+          git add build_tail.log
+          git commit -m "build log"
+          git push
