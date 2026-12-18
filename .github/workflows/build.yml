@@ -1,0 +1,42 @@
+name: Build APK
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:3.5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unpack project
+        run: |
+          mkdir -p /tmp/proj
+          unzip -q -o brutal_fps_shooter.zip -d /tmp/proj
+          PROJ=$(dirname "$(find /tmp/proj -name project.godot | head -n1)")
+          echo "PROJ=$PROJ" >> $GITHUB_ENV
+
+      - name: Build APK
+        run: |
+          mkdir -p ~/.local/share/godot/templates
+          mv /root/.local/share/godot/templates/3.5.stable ~/.local/share/godot/templates/3.5.stable || true
+          cd "$PROJ"
+          sed -i 's/permissions\/internet=false/permissions\/internet=true/' export_presets.cfg
+          mkdir -p /tmp/out
+          godot -v --export-debug "Android" /tmp/out/game.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: game-apk
+          path: /tmp/out/game.apk
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-${{ github.run_number }}
+          name: APK ${{ github.run_number }}
+          files: /tmp/out/game.apk
